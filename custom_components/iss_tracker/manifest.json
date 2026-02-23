@@ -1,0 +1,12 @@
+{
+  "domain": "iss_tracker",
+  "name": "ISS Tracker",
+  "codeowners": ["@cnelson-pdx"],
+  "config_flow": true,
+  "documentation": "https://github.com/cnelson-pdx/ha-iss-tracker",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/cnelson-pdx/ha-iss-tracker/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}

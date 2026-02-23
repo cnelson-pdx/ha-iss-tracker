@@ -1,0 +1,13 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "ISS Tracker",
+        "description": "Track the International Space Station position, telemetry, and people currently in space. No configuration needed — just click submit."
+      }
+    },
+    "abort": {
+      "already_configured": "ISS Tracker is already configured."
+    }
+  }
+}
